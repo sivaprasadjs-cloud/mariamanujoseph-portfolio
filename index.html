@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maria Manu Joseph — Project Delivery, Agile & Quality Assurance</title>
+  <meta name="description" content="Chronological portfolio of Maria Manu Joseph, a Project Scrum Master and Delivery Professional in Dubai with 5+ years of experience across banking, logistics, finance, education, and real estate technology." />
+
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=JetBrains+Mono:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Apply saved theme & palette immediately to prevent flash -->
+  <script>
+    (function () {
+      try {
+        const savedTheme = localStorage.getItem('mmj-theme');
+        document.documentElement.setAttribute('data-theme', savedTheme === 'light' ? 'light' : 'dark');
+        const savedPalette = localStorage.getItem('mmj-palette');
+        const allowed = ['gold', 'emerald', 'sapphire', 'terracotta'];
+        document.documentElement.setAttribute('data-palette', allowed.includes(savedPalette) ? savedPalette : 'gold');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        document.documentElement.setAttribute('data-palette', 'gold');
+      }
+    })();
+  </script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0E1012',
+            charcoal: '#121316',
+            alabaster: '#F4F4F0',
+            pewter: '#A3A7AE',
+            gold: '#D4AF37',
+            bronze: '#C5A059',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <style>
+    :root {
+      --bg: #0E1012;
+      --bg-elevated: #14171B;
+      --surface: rgba(255, 255, 255, 0.038);
+      --surface-hover: rgba(255, 255, 255, 0.065);
+      --border: rgba(255, 255, 255, 0.1);
+      --border-strong: rgba(212, 175, 55, 0.42);
+      --text: #F4F4F0;
+      --muted: #A3A7AE;
+      --accent: #D4AF37;
+      --accent-soft: #C5A059;
+      --accent-rgb: 212, 175, 55;
+      --header-bg: rgba(14, 16, 18, 0.78);
+      --modal-bg: #13161A;
+      --grid-line: rgba(255, 255, 255, 0.025);
+    }
+
+    html[data-theme="light"] {
+      --bg: #F6F4EF;
+      --bg-elevated: #ECE8DF;
+      --surface: rgba(255, 255, 255, 0.8);
+      --surface-hover: rgba(255, 255, 255, 0.96);
+      --border: rgba(20, 21, 24, 0.11);
+      --border-strong: rgba(var(--accent-rgb), 0.48);
+      --text: #141518;
+      --muted: #52565E;
+      --accent: #9A7616;
+      --accent-soft: #856312;
+      --accent-rgb: 154, 118, 22;
+      --header-bg: rgba(246, 244, 239, 0.84);
+      --modal-bg: #FAF8F4;
+      --grid-line: rgba(20, 21, 24, 0.045);
+    }
+
+    /* Curated Palettes — Dark Mode */
+    html[data-palette="emerald"] {
+      --accent: #58B897;
+      --accent-soft: #439B7E;
+      --accent-rgb: 88, 184, 151;
+      --border-strong: rgba(88, 184, 151, 0.44);
+    }
+    html[data-palette="sapphire"] {
+      --accent: #6FA6D9;
+      --accent-soft: #568EC4;
+      --accent-rgb: 111, 166, 217;
+      --border-strong: rgba(111, 166, 217, 0.44);
+    }
+    html[data-palette="terracotta"] {
+      --accent: #D98C7A;
+      --accent-soft: #C47563;
+      --accent-rgb: 217, 140, 122;
+      --border-strong: rgba(217, 140, 122, 0.44);
+    }
+
+    /* Curated Palettes — Light Mode */
+    html[data-theme="light"][data-palette="emerald"] {
+      --accent: #1F6E56;
+      --accent-soft: #185945;
+      --accent-rgb: 31, 110, 86;
+      --border-strong: rgba(31, 110, 86, 0.48);
+    }
+    html[data-theme="light"][data-palette="sapphire"] {
+      --accent: #255A8A;
+      --accent-soft: #1D4A73;
+      --accent-rgb: 37, 90, 138;
+      --border-strong: rgba(37, 90, 138, 0.48);
+    }
+    html[data-theme="light"][data-palette="terracotta"] {
+      --accent: #9E4D3B;
+      --accent-soft: #873E2F;
+      --accent-rgb: 158, 77, 59;
+      --border-strong: rgba(158, 77, 59, 0.48);
+    }
+
+    /* Route accent classes through dynamic CSS variables */
+    .text-gold,
+    .text-gold\/95,
+    .text-gold\/90,
+    .text-gold\/85,
+    .hover\:text-gold:hover,
+    .group:hover .group-hover\:text-gold {
+      color: var(--accent) !important;
+    }
+    .text-bronze {
+      color: var(--accent-soft) !important;
+    }
+    .bg-gold {
+      background-color: var(--accent) !important;
+    }
+    .bg-gold\/10,
+    .bg-gold\/\[0\.07\],
+    .bg-gold\/\[0\.14\],
+    .hover\:bg-gold\/\[0\.14\]:hover,
+    .hover\:bg-gold\/\[0\.1\]:hover {
+      background-color: rgba(var(--accent-rgb), 0.12) !important;
+    }
+    .bg-gold\/\[0\.07\] {
+      background-color: rgba(var(--accent-rgb), 0.08) !important;
+    }
+    .bg-gold\/\[0\.06\],
+    .bg-gold\/\[0\.045\],
+    .bg-gold\/\[0\.035\] {
+      background-color: rgba(var(--accent-rgb), 0.065) !important;
+    }
+    .border-gold,
+    .hover\:border-gold:hover {
+      border-color: var(--accent) !important;
+    }
+    .border-gold\/40 {
+      border-color: rgba(var(--accent-rgb), 0.42) !important;
+    }
+    .border-gold\/30,
+    .border-gold\/25,
+    .border-gold\/20 {
+      border-color: rgba(var(--accent-rgb), 0.28) !important;
+    }
+    .border-gold\/60 {
+      border-color: rgba(var(--accent-rgb), 0.6) !important;
+    }
+    .filter-btn.is-selected {
+      background: rgba(var(--accent-rgb), 0.14) !important;
+      border-color: rgba(var(--accent-rgb), 0.55) !important;
+      color: var(--text) !important;
+    }
+    .pill-tag:hover {
+      border-color: rgba(var(--accent-rgb), 0.48) !important;
+      background: rgba(var(--accent-rgb), 0.09) !important;
+    }
+    .cursor-ring {
+      border-color: rgba(var(--accent-rgb), 0.52) !important;
+    }
+    .cursor-ring.is-hover {
+      background-color: rgba(var(--accent-rgb), 0.1) !important;
+      border-color: rgba(var(--accent-rgb), 0.85) !important;
+    }
+    .cursor-dot {
+      background-color: var(--accent) !important;
+    }
+    #timeline-progress-bar {
+      background: linear-gradient(to bottom, var(--accent-soft), var(--accent), var(--text)) !important;
+      box-shadow: 0 0 12px rgba(var(--accent-rgb), 0.42) !important;
+    }
+    #nav-progress {
+      background: linear-gradient(to right, var(--accent-soft), var(--accent), var(--text)) !important;
+    }
+    .era-node.bg-gold {
+      background-color: var(--accent) !important;
+      box-shadow: 0 0 16px rgba(var(--accent-rgb), 0.6) !important;
+    }
+    ::selection {
+      background: rgba(var(--accent-rgb), 0.28) !important;
+      color: var(--text) !important;
+    }
+    /* Synchronize inline SVG accent strokes & fills with active palette */
+    svg circle[stroke="#D4AF37"],
+    svg rect[stroke="#D4AF37"],
+    svg line[stroke="#D4AF37"],
+    svg polygon[stroke="#D4AF37"],
+    svg path[stroke="#D4AF37"] {
+      stroke: var(--accent) !important;
+    }
+    svg circle[fill="#D4AF37"],
+    svg polygon[fill="#D4AF37"] {
+      fill: var(--accent) !important;
+    }
+    /* Palette Popover */
+    #palette-popover {
+      opacity: 0;
+      transform: translateY(-6px) scale(0.96);
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+    #palette-popover.is-open {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+    .swatch-btn.is-active {
+      box-shadow: 0 0 0 2px var(--bg), 0 0 0 3.5px var(--accent);
+      transform: scale(1.1);
+    }
+    /* Background interactive canvas */
+    #geo-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.65;
+    }
+    main, footer {
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Smooth theme transition */
+    body,
+    header,
+    footer,
+    section,
+    .glass-card,
+    .pill-tag,
+    .modal-panel {
+      transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+    }
+
+    /* Theme-aware overrides for Tailwind utility classes */
+    html[data-theme="light"] body,
+    html[data-theme="light"] footer {
+      background-color: var(--bg) !important;
+      color: var(--text) !important;
+    }
+
+    html[data-theme="light"] header {
+      background-color: var(--header-bg) !important;
+      border-bottom-color: rgba(20, 21, 24, 0.08) !important;
+    }
+
+    html[data-theme="light"] .bg-charcoal\/55,
+    html[data-theme="light"] .bg-charcoal\/70 {
+      background-color: rgba(236, 232, 223, 0.65) !important;
+    }
+
+    html[data-theme="light"] .bg-obsidian {
+      background-color: var(--bg) !important;
+    }
+
+    html[data-theme="light"] .text-alabaster,
+    html[data-theme="light"] .text-alabaster\/95,
+    html[data-theme="light"] .text-alabaster\/90,
+    html[data-theme="light"] .text-alabaster\/85,
+    html[data-theme="light"] .text-alabaster\/80 {
+      color: #141518 !important;
+    }
+
+    html[data-theme="light"] .text-pewter,
+    html[data-theme="light"] .text-pewter\/85,
+    html[data-theme="light"] .text-pewter\/80,
+    html[data-theme="light"] .text-pewter\/70 {
+      color: #52565E !important;
+    }
+
+    /* Accent colors are driven dynamically by var(--accent) / var(--accent-soft) */
+
+    html[data-theme="light"] .border-white\/\[0\.06\],
+    html[data-theme="light"] .border-white\/\[0\.07\],
+    html[data-theme="light"] .border-white\/\[0\.08\],
+    html[data-theme="light"] .border-white\/\[0\.1\],
+    html[data-theme="light"] .border-white\/10,
+    html[data-theme="light"] .border-white\/15,
+    html[data-theme="light"] .border-white\/20 {
+      border-color: rgba(20, 21, 24, 0.12) !important;
+    }
+
+    html[data-theme="light"] .bg-white\/\[0\.03\],
+    html[data-theme="light"] .bg-white\/\[0\.04\],
+    html[data-theme="light"] .bg-white\/\[0\.1\],
+    html[data-theme="light"] .bg-white\/15 {
+      background-color: rgba(20, 21, 24, 0.06) !important;
+    }
+
+    html[data-theme="light"] .glass-card {
+      box-shadow: 0 10px 30px rgba(20, 21, 24, 0.045);
+    }
+
+    html[data-theme="light"] .pill-tag {
+      background: rgba(20, 21, 24, 0.035);
+      border-color: rgba(20, 21, 24, 0.12);
+    }
+
+    html[data-theme="light"] .pill-tag:hover {
+      background: rgba(var(--accent-rgb), 0.1);
+      border-color: rgba(var(--accent-rgb), 0.45);
+      color: #141518;
+    }
+
+    html[data-theme="light"] .filter-btn.is-selected {
+      background: rgba(var(--accent-rgb), 0.14);
+      border-color: rgba(var(--accent-rgb), 0.55);
+      color: #141518 !important;
+    }
+
+    html[data-theme="light"] .text-white,
+    html[data-theme="light"] .text-white\/20,
+    html[data-theme="light"] .text-white\/15 {
+      color: rgba(20, 21, 24, 0.45) !important;
+    }
+
+    html[data-theme="light"] .text-obsidian {
+      color: #FAF8F4 !important;
+    }
+
+    html[data-theme="light"] .bg-obsidian\/75 {
+      background-color: var(--header-bg) !important;
+    }
+
+    html[data-theme="light"] .grain-overlay {
+      opacity: 0.018;
+    }
+
+    html[data-theme="light"] .ambient-glow {
+      opacity: 0.55;
+    }
+
+    html[data-theme="light"] #connect-modal {
+      background-color: rgba(20, 21, 24, 0.42);
+    }
+
+    html[data-theme="light"] .modal-panel {
+      background-color: var(--modal-bg) !important;
+      border-color: rgba(var(--accent-rgb), 0.35) !important;
+    }
+
+    /* Update SVG hardcoded strokes & fills in light mode */
+    html[data-theme="light"] svg circle[stroke="#F4F4F0"],
+    html[data-theme="light"] svg rect[stroke="#F4F4F0"],
+    html[data-theme="light"] svg path[stroke="#F4F4F0"] {
+      stroke: #141518;
+    }
+
+    html[data-theme="light"] svg circle[fill="#F4F4F0"],
+    html[data-theme="light"] svg polygon[fill="#F4F4F0"] {
+      fill: #141518;
+    }
+
+    html[data-theme="light"] svg circle[fill="#0E1012"] {
+      fill: #F6F4EF;
+    }
+
+    html[data-theme="light"] svg text[fill="#8E9299"] {
+      fill: #52565E;
+    }
+
+    /* Theme toggle icon visibility */
+    .icon-sun { display: block; }
+    .icon-moon { display: none; }
+    html[data-theme="light"] .icon-sun { display: none; }
+    html[data-theme="light"] .icon-moon { display: block; }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Subtle architectural Swiss grid background */
+    .swiss-grid-bg {
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 96px 96px;
+    }
+
+    /* Subtle film grain overlay via inline SVG data URI */
+    .grain-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 40;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Frosted glass card */
+    .glass-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: border-color 0.3s ease, background-color 0.3s ease;
+    }
+
+    .glass-card:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+    }
+
+    /* Skill / metadata pill */
+    .pill-tag {
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      background: rgba(255, 255, 255, 0.025);
+      transition: border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .pill-tag:hover {
+      border-color: rgba(212, 175, 55, 0.45);
+      color: var(--text);
+      background: rgba(212, 175, 55, 0.08);
+    }
+
+    /* Line reveal mask */
+    .reveal-mask {
+      overflow: hidden;
+      display: block;
+    }
+
+    /* Ambient glow */
+    .ambient-glow {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(110px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Custom cursor (desktop only) */
+    .cursor-ring {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 32px;
+      height: 32px;
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      border-radius: 9999px;
+      pointer-events: none;
+      z-index: 100;
+      transform: translate(-50%, -50%);
+      transition: width 0.25s ease, height 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, opacity 0.25s ease;
+      opacity: 0;
+    }
+
+    .cursor-ring.is-active {
+      opacity: 1;
+    }
+
+    .cursor-ring.is-hover {
+      width: 52px;
+      height: 52px;
+      background-color: rgba(212, 175, 55, 0.08);
+      border-color: rgba(212, 175, 55, 0.85);
+    }
+
+    .cursor-dot {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 4px;
+      background-color: var(--accent);
+      border-radius: 9999px;
+      pointer-events: none;
+      z-index: 101;
+      transform: translate(-50%, -50%);
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .cursor-dot.is-active {
+      opacity: 1;
+    }
+
+    /* Scroll cue animation */
+    @keyframes scrollDrop {
+      0% { transform: translateY(-100%); opacity: 0; }
+      35% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateY(200%); opacity: 0; }
+    }
+
+    .scroll-cue-line {
+      animation: scrollDrop 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+    }
+
+    /* Slow ambient rotation for geometric motif */
+    @keyframes slowOrbit {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes slowOrbitReverse {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+
+    .orbit-cw {
+      transform-origin: center;
+      animation: slowOrbit 48s linear infinite;
+    }
+
+    .orbit-ccw {
+      transform-origin: center;
+      animation: slowOrbitReverse 64s linear infinite;
+    }
+
+    /* Active filter button */
+    .filter-btn.is-selected {
+      background: rgba(212, 175, 55, 0.14);
+      border-color: rgba(212, 175, 55, 0.55);
+      color: var(--text);
+    }
+
+    /* Focus rings for keyboard accessibility */
+    a:focus-visible,
+    button:focus-visible {
+      outline: 1px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    /* Modal transition */
+    #connect-modal {
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    #connect-modal.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    #connect-modal.is-open .modal-panel {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-panel {
+      transform: translateY(18px) scale(0.98);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-cue-line,
+      .orbit-cw,
+      .orbit-ccw {
+        animation: none !important;
+      }
+      .cursor-ring,
+      .cursor-dot {
+        display: none !important;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    @media (hover: none) and (pointer: coarse) {
+      .cursor-ring,
+      .cursor-dot {
+        display: none !important;
+      }
+    }
+
+    /* Selection color */
+    ::selection {
+      background: rgba(212, 175, 55, 0.28);
+      color: #F4F4F0;
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-alabaster antialiased">
+  <!-- Interactive Geometric Background Canvas -->
+  <canvas id="geo-canvas" aria-hidden="true"></canvas>
+
+  <!-- Grain Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Custom Cursor (Desktop) -->
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Persistent Top Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 border-b border-white/[0.06] bg-obsidian/75 backdrop-blur-md">
+    <nav class="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 md:px-10" aria-label="Primary navigation">
+      <a href="#prologue" class="group flex items-center gap-3 interactive-target" aria-label="Maria Manu Joseph home">
+        <svg class="h-7 w-7 text-gold transition-transform duration-500 group-hover:rotate-45" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="4" y="4" width="24" height="24" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.45" />
+          <rect x="9" y="9" width="14" height="14" transform="rotate(45 16 16)" stroke="currentColor" stroke-width="1" />
+          <circle cx="16" cy="16" r="2" fill="currentColor" />
+        </svg>
+        <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-alabaster/90">MMJ</span>
+      </a>
+
+      <div class="hidden items-center gap-8 md:flex">
+        <a href="#journey" class="font-mono text-[11px] uppercase tracking-[0.18em] text-pewter transition-colors hover:text-alabaster interactive-target">Journey</a>
+        <a href="#projects" class="font-mono text-[11px] uppercase tracking-[0.18em] text-pewter transition-colors hover:text-alabaster interactive-target">Projects</a>
+        <a href="#synthesis" class="font-mono text-[11px] uppercase tracking-[0.18em] text-pewter transition-colors hover:text-alabaster interactive-target">Synthesis</a>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <!-- Curated Palette Switcher (compact, clutter-free popover) -->
+        <div class="relative">
+          <button type="button" id="palette-toggle" class="interactive-target inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/15 bg-white/[0.03] transition-colors hover:border-gold" aria-label="Change color palette" aria-expanded="false" aria-controls="palette-popover" title="Color palette">
+            <span class="h-3 w-3 rounded-full bg-gold transition-colors"></span>
+          </button>
+          <div id="palette-popover" class="absolute right-0 top-11 flex items-center gap-2.5 rounded-full border border-white/15 bg-obsidian/95 px-3 py-2 shadow-xl backdrop-blur-md" role="menu" aria-label="Choose accent palette">
+            <button type="button" class="swatch-btn interactive-target h-4 w-4 rounded-full transition-transform hover:scale-110" data-palette="gold" style="background:#D4AF37" aria-label="Champagne Gold palette" title="Champagne Gold"></button>
+            <button type="button" class="swatch-btn interactive-target h-4 w-4 rounded-full transition-transform hover:scale-110" data-palette="emerald" style="background:#58B897" aria-label="Emerald Sage palette" title="Emerald Sage"></button>
+            <button type="button" class="swatch-btn interactive-target h-4 w-4 rounded-full transition-transform hover:scale-110" data-palette="sapphire" style="background:#6FA6D9" aria-label="Sapphire Mist palette" title="Sapphire Mist"></button>
+            <button type="button" class="swatch-btn interactive-target h-4 w-4 rounded-full transition-transform hover:scale-110" data-palette="terracotta" style="background:#D98C7A" aria-label="Rose Terracotta palette" title="Rose Terracotta"></button>
+          </div>
+        </div>
+
+        <button type="button" id="theme-toggle" class="interactive-target inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/15 bg-white/[0.03] text-alabaster transition-colors hover:border-gold hover:text-gold" aria-label="Switch to light theme" title="Toggle light / dark theme">
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+        </button>
+
+        <button type="button" data-open-modal class="magnetic-btn interactive-target inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/[0.07] px-4 py-1.5 font-mono text-[11px] uppercase tracking-[0.16em] text-alabaster transition-colors hover:border-gold hover:bg-gold/[0.14]">
+          <span class="h-1.5 w-1.5 rounded-full bg-gold"></span>
+          Connect
+        </button>
+      </div>
+    </nav>
+    <!-- Live Scroll Progress Hairline -->
+    <div class="relative h-[1px] w-full bg-white/[0.04]">
+      <div id="nav-progress" class="h-full w-full origin-left scale-x-0 bg-gradient-to-r from-bronze via-gold to-alabaster"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================== -->
+    <!-- PHASE 1: THE PROLOGUE (HERO SECTION)                                -->
+    <!-- =================================================================== -->
+    <section id="prologue" class="relative flex min-h-screen flex-col justify-between overflow-hidden swiss-grid-bg pt-24 pb-10">
+      <!-- Ambient Radial Glows -->
+      <div class="ambient-glow -top-32 right-0 h-[520px] w-[520px] bg-gold/[0.07]"></div>
+      <div class="ambient-glow bottom-0 -left-40 h-[440px] w-[440px] bg-slate-500/[0.06]"></div>
+
+      <!-- Subtle Parallax Background Geometric Astrolabe SVG -->
+      <div class="parallax-slow pointer-events-none absolute -right-32 top-1/2 hidden -translate-y-1/2 lg:block" data-speed="0.18" aria-hidden="true">
+        <svg class="h-[680px] w-[680px] text-white" viewBox="0 0 600 600" fill="none">
+          <g class="orbit-cw">
+            <circle cx="300" cy="300" r="260" stroke="currentColor" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="2 8" />
+            <circle cx="300" cy="300" r="210" stroke="currentColor" stroke-opacity="0.05" stroke-width="1" />
+            <line x1="300" y1="20" x2="300" y2="580" stroke="currentColor" stroke-opacity="0.04" stroke-width="1" />
+            <line x1="20" y1="300" x2="580" y2="300" stroke="currentColor" stroke-opacity="0.04" stroke-width="1" />
+            <circle cx="300" cy="90" r="3" fill="#D4AF37" fill-opacity="0.55" />
+            <circle cx="510" cy="300" r="2.5" fill="#D4AF37" fill-opacity="0.35" />
+          </g>
+          <g class="orbit-ccw">
+            <rect x="165" y="165" width="270" height="270" transform="rotate(45 300 300)" stroke="#D4AF37" stroke-opacity="0.12" stroke-width="0.9" />
+            <circle cx="300" cy="300" r="142" stroke="currentColor" stroke-opacity="0.07" stroke-width="1" stroke-dasharray="6 10" />
+            <circle cx="300" cy="158" r="2.5" fill="#F4F4F0" fill-opacity="0.45" />
+          </g>
+          <circle cx="300" cy="300" r="72" stroke="#D4AF37" stroke-opacity="0.22" stroke-width="0.9" />
+          <circle cx="300" cy="300" r="4" fill="#D4AF37" fill-opacity="0.6" />
+        </svg>
+      </div>
+
+      <!-- Main Hero Content -->
+      <div class="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-center px-6 md:px-10">
+        <div class="hero-stagger mb-6 flex flex-wrap items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em] text-pewter">
+          <span class="inline-block h-[1px] w-8 bg-gold"></span>
+          <span>Dubai, UAE</span>
+          <span class="text-white/20">/</span>
+          <span>2017 — Present</span>
+        </div>
+
+        <h1 class="hero-stagger max-w-5xl font-serif text-[clamp(2.9rem,7.6vw,6.8rem)] font-light leading-[0.95] tracking-[-0.025em] text-alabaster">
+          Maria Manu
+          <span class="block italic text-alabaster/95">Joseph<span class="text-gold">.</span></span>
+        </h1>
+
+        <div class="hero-stagger mt-6 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-[11px] uppercase tracking-[0.2em] text-bronze sm:text-xs">
+          <span class="whitespace-nowrap">Project Delivery &amp; Coordination</span>
+          <span class="hidden text-gold/40 sm:inline" aria-hidden="true">|</span>
+          <span class="whitespace-nowrap">Business Analysis</span>
+          <span class="hidden text-gold/40 sm:inline" aria-hidden="true">|</span>
+          <span class="whitespace-nowrap">Quality Assurance</span>
+        </div>
+
+        <p class="hero-stagger mt-5 max-w-2xl text-base font-light leading-[1.7] text-pewter md:text-lg">
+          Orchestrating software delivery with structural clarity—aligning Business Analysts, UI/UX designers, engineers, QA teams, and stakeholders across banking, logistics, finance, education, and real estate technology.
+        </p>
+
+        <!-- Key Proof Metrics Row (100% from CV) -->
+        <div class="hero-stagger mt-9 grid max-w-3xl grid-cols-2 gap-6 border-t border-white/[0.1] pt-7 sm:grid-cols-4">
+          <div>
+            <p class="font-serif text-3xl font-light text-alabaster md:text-4xl">5+</p>
+            <p class="mt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-pewter">Years Experience</p>
+          </div>
+          <div>
+            <p class="font-serif text-3xl font-light text-alabaster md:text-4xl">06</p>
+            <p class="mt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-pewter">Project Highlights</p>
+          </div>
+          <div>
+            <p class="font-serif text-3xl font-light text-alabaster md:text-4xl">05</p>
+            <p class="mt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-pewter">Industry Domains</p>
+          </div>
+          <div>
+            <p class="font-serif text-3xl font-light text-alabaster md:text-4xl">SDLC</p>
+            <p class="mt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-pewter">Agile &amp; Manual QA</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Scroll Cue -->
+      <div class="relative z-10 mx-auto flex w-full max-w-7xl items-end justify-between px-6 pt-8 md:px-10">
+        <a href="#journey" class="group inline-flex items-center gap-4 interactive-target">
+          <div class="relative h-12 w-[1px] overflow-hidden bg-white/15">
+            <div class="scroll-cue-line h-1/2 w-full bg-gold"></div>
+          </div>
+          <div>
+            <span class="block font-mono text-[10px] uppercase tracking-[0.22em] text-pewter transition-colors group-hover:text-gold">Scroll to begin</span>
+            <span class="block font-serif text-sm italic text-alabaster/80">Prologue · The Chronological Journey</span>
+          </div>
+        </a>
+        <div class="flex items-center gap-5">
+          <a href="CV/Maria-Manu-Joseph-CV.pdf" download="Maria-Manu-Joseph-CV.pdf" class="interactive-target inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-4 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-alabaster transition-colors hover:border-gold hover:text-gold">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" />
+            </svg>
+            Download CV
+          </a>
+          <p class="hidden font-mono text-[10px] uppercase tracking-[0.2em] text-pewter/70 sm:block">
+            B.Tech → Scrum Master
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PHASE 2: THE CHRONOLOGICAL JOURNEY (GRADUATION -> PRESENT)          -->
+    <!-- =================================================================== -->
+    <section id="journey" class="relative overflow-hidden py-24 md:py-36">
+      <div class="ambient-glow left-1/2 top-24 h-[500px] w-[700px] -translate-x-1/2 bg-gold/[0.035]"></div>
+
+      <div class="relative z-10 mx-auto max-w-7xl px-6 md:px-10">
+        <!-- Section Intro -->
+        <div class="reveal-block mb-20 max-w-3xl md:mb-28">
+          <div class="mb-4 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em] text-gold">
+            <span class="inline-block h-[1px] w-8 bg-gold"></span>
+            <span>Phase II · 2017 — Present</span>
+          </div>
+          <h2 class="font-serif text-[clamp(2.4rem,5.2vw,4.5rem)] font-light leading-[1.02] tracking-[-0.02em] text-alabaster">
+            A chronicle of <span class="italic text-gold/90">structured execution</span>.
+          </h2>
+          <p class="mt-5 max-w-xl text-sm font-light leading-relaxed text-pewter md:text-base">
+            From computer science foundations in Kerala to cross-functional Scrum leadership in Dubai—each chapter builds a sharper balance of delivery rigor, stakeholder empathy, and quality assurance.
+          </p>
+        </div>
+
+        <!-- Timeline Wrapper with Continuous SVG Progress Spine -->
+        <div class="relative" id="timeline-wrapper">
+          <!-- Continuous Vertical Progress Spine (GPU-accelerated scaleY) -->
+          <div class="pointer-events-none absolute left-4 top-0 bottom-0 w-[1.5px] bg-white/[0.1] md:left-1/2 md:-translate-x-1/2" aria-hidden="true">
+            <div id="timeline-progress-bar" class="h-full w-full origin-top scale-y-0 bg-gradient-to-b from-bronze via-gold to-alabaster shadow-[0_0_12px_rgba(212,175,55,0.45)]"></div>
+          </div>
+
+          <div class="space-y-24 md:space-y-36">
+            <!-- ==================== ERA I: 2017 - 2021 ==================== -->
+            <article class="timeline-era relative grid grid-cols-1 gap-10 pl-12 md:grid-cols-2 md:gap-16 md:pl-0">
+              <!-- Timeline Node Dot -->
+              <span class="era-node absolute left-[10px] top-3 h-3 w-3 rounded-full border border-gold/60 bg-obsidian transition-all duration-500 md:left-1/2 md:-translate-x-1/2" aria-hidden="true"></span>
+
+              <!-- Content Column (Left on desktop) -->
+              <div class="md:pr-10 md:text-right">
+                <span class="inline-block font-mono text-[11px] uppercase tracking-[0.22em] text-gold">Era 01 &nbsp;·&nbsp; 2017 — 2021</span>
+                <blockquote class="mt-3 font-serif text-[clamp(1.9rem,3.4vw,3rem)] font-light italic leading-[1.12] text-alabaster">
+                  “Before leading systems, I learned to think inside them.”
+                </blockquote>
+
+                <div class="glass-card mt-7 rounded-sm p-6 text-left md:p-8">
+                  <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-white/[0.07] pb-4">
+                    <div>
+                      <h3 class="text-lg font-medium text-alabaster md:text-xl">Bachelor of Technology (B.Tech)</h3>
+                      <p class="mt-1 text-sm text-bronze">Computer Science and Engineering</p>
+                    </div>
+                    <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-pewter">2017 – 2021</span>
+                  </div>
+                  <p class="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-pewter">
+                    Kerala Technical University (KTU) &nbsp;·&nbsp; Kerala, India
+                  </p>
+                  <p class="mt-4 text-sm font-light leading-relaxed text-alabaster/80">
+                    Established the technical vocabulary and analytical discipline behind software engineering—forming a lasting bridge between business requirements and how engineering teams build, test, and ship products.
+                  </p>
+                  <div class="mt-5 flex flex-wrap gap-2">
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Computer Science</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Engineering Foundations</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">SDLC Principles</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Analytical Logic</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Evolving SVG Motif Column (Right on desktop) -->
+              <div class="flex items-center justify-center md:pl-10">
+                <div class="era-svg glass-card relative flex w-full max-w-md flex-col items-center justify-center overflow-hidden rounded-sm p-8">
+                  <span class="mb-4 self-start font-mono text-[10px] uppercase tracking-[0.2em] text-pewter">Fig. 01 — Structural Blueprint</span>
+                  <svg class="h-52 w-52 text-alabaster md:h-60 md:w-60" viewBox="0 0 240 240" fill="none" aria-label="Abstract blueprint grid symbolizing computer science foundations">
+                    <g stroke="currentColor" stroke-opacity="0.14" stroke-width="0.8">
+                      <rect x="30" y="30" width="180" height="180" />
+                      <line x1="90" y1="30" x2="90" y2="210" />
+                      <line x1="150" y1="30" x2="150" y2="210" />
+                      <line x1="30" y1="90" x2="210" y2="90" />
+                      <line x1="30" y1="150" x2="210" y2="150" />
+                    </g>
+                    <circle class="draw-shape" cx="120" cy="120" r="60" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.85" />
+                    <line x1="30" y1="210" x2="210" y2="30" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="0.9" stroke-dasharray="4 4" />
+                    <circle cx="90" cy="90" r="3.5" fill="#F4F4F0" fill-opacity="0.85" />
+                    <circle cx="150" cy="90" r="3.5" fill="#D4AF37" />
+                    <circle cx="90" cy="150" r="3.5" fill="#D4AF37" />
+                    <circle cx="150" cy="150" r="3.5" fill="#F4F4F0" fill-opacity="0.85" />
+                    <circle cx="120" cy="120" r="5" stroke="#D4AF37" stroke-width="1.2" fill="#0E1012" />
+                  </svg>
+                  <p class="mt-4 self-end font-mono text-[10px] tracking-[0.14em] text-pewter/80">FOUNDATION / 4 NODES</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- ==================== ERA II: 2021 - 2023 ==================== -->
+            <article class="timeline-era relative grid grid-cols-1 gap-10 pl-12 md:grid-cols-2 md:gap-16 md:pl-0">
+              <span class="era-node absolute left-[10px] top-3 h-3 w-3 rounded-full border border-gold/60 bg-obsidian transition-all duration-500 md:left-1/2 md:-translate-x-1/2" aria-hidden="true"></span>
+
+              <!-- Evolving SVG Motif Column (Left on desktop) -->
+              <div class="order-2 flex items-center justify-center md:order-1 md:pr-10">
+                <div class="era-svg glass-card relative flex w-full max-w-md flex-col items-center justify-center overflow-hidden rounded-sm p-8">
+                  <span class="mb-4 self-start font-mono text-[10px] uppercase tracking-[0.2em] text-pewter">Fig. 02 — Triangulation Flow</span>
+                  <svg class="h-52 w-full max-w-[260px] text-alabaster md:h-60" viewBox="0 0 260 220" fill="none" aria-label="Abstract triangulation diagram connecting clients, developers, and content/QA teams">
+                    <!-- Connecting Paths -->
+                    <polygon class="draw-shape" points="130,30 40,178 220,178" stroke="#D4AF37" stroke-width="1.15" stroke-opacity="0.7" fill="rgba(212,175,55,0.03)" />
+                    <line x1="130" y1="30" x2="130" y2="128" stroke="currentColor" stroke-opacity="0.2" stroke-dasharray="3 4" />
+                    <line x1="40" y1="178" x2="130" y2="128" stroke="currentColor" stroke-opacity="0.2" stroke-dasharray="3 4" />
+                    <line x1="220" y1="178" x2="130" y2="128" stroke="currentColor" stroke-opacity="0.2" stroke-dasharray="3 4" />
+                    <!-- Center Coordinator Hub -->
+                    <circle cx="130" cy="128" r="24" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="0.9" />
+                    <circle cx="130" cy="128" r="7" fill="#D4AF37" />
+                    <!-- Outer Nodes -->
+                    <circle cx="130" cy="30" r="9" fill="#0E1012" stroke="#F4F4F0" stroke-width="1.2" />
+                    <circle cx="40" cy="178" r="9" fill="#0E1012" stroke="#F4F4F0" stroke-width="1.2" />
+                    <circle cx="220" cy="178" r="9" fill="#0E1012" stroke="#F4F4F0" stroke-width="1.2" />
+                    <!-- Crisp Labels -->
+                    <text x="130" y="14" text-anchor="middle" fill="#8E9299" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1.4">CLIENTS</text>
+                    <text x="40" y="204" text-anchor="middle" fill="#8E9299" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1.4">DEV</text>
+                    <text x="220" y="204" text-anchor="middle" fill="#8E9299" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1.4">CONTENT / QA</text>
+                  </svg>
+                  <p class="mt-4 self-end font-mono text-[10px] tracking-[0.14em] text-pewter/80">COORDINATION / END-TO-END</p>
+                </div>
+              </div>
+
+              <!-- Content Column (Right on desktop) -->
+              <div class="order-1 md:order-2 md:pl-10">
+                <span class="inline-block font-mono text-[11px] uppercase tracking-[0.22em] text-gold">Era 02 &nbsp;·&nbsp; May 2021 — Nov 2023</span>
+                <blockquote class="mt-3 font-serif text-[clamp(1.9rem,3.4vw,3rem)] font-light italic leading-[1.12] text-alabaster">
+                  “Where requirements become rhythm, and feedback becomes momentum.”
+                </blockquote>
+
+                <div class="glass-card mt-7 rounded-sm p-6 md:p-8">
+                  <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-white/[0.07] pb-4">
+                    <div>
+                      <h3 class="text-lg font-medium text-alabaster md:text-xl">Project Coordinator</h3>
+                      <p class="mt-1 text-sm text-bronze">Aten India Software Solutions</p>
+                    </div>
+                    <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-pewter">May 2021 – Nov 2023</span>
+                  </div>
+                  <p class="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-pewter">
+                    Trivandrum, India
+                  </p>
+                  <ul class="mt-5 space-y-3 text-sm font-light leading-relaxed text-alabaster/80">
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Coordinated software project activities from requirements gathering through development, testing, and delivery.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Acted as a coordination point between clients, developers, and content teams to clarify requirements and communicate expectations.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Monitored implementation progress, tracked deliverables, and followed up with internal teams on outstanding activities.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Supported manual QA by performing functional checks, identifying issues, reporting defects, and coordinating fixes.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Organized client demonstrations, collected feedback, and coordinated requested changes with development teams.</span></li>
+                  </ul>
+                  <div class="mt-6 flex flex-wrap gap-2">
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Requirements Gathering</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Client Demos</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Manual QA</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Defect Reporting</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Deliverable Tracking</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- ==================== ERA III: DEC 2023 - MAY 2024 ==================== -->
+            <article class="timeline-era relative grid grid-cols-1 gap-10 pl-12 md:grid-cols-2 md:gap-16 md:pl-0">
+              <span class="era-node absolute left-[10px] top-3 h-3 w-3 rounded-full border border-gold/60 bg-obsidian transition-all duration-500 md:left-1/2 md:-translate-x-1/2" aria-hidden="true"></span>
+
+              <!-- Content Column (Left on desktop) -->
+              <div class="md:pr-10 md:text-right">
+                <span class="inline-block font-mono text-[11px] uppercase tracking-[0.22em] text-gold">Era 03 &nbsp;·&nbsp; Dec 2023 — May 2024</span>
+                <blockquote class="mt-3 font-serif text-[clamp(1.9rem,3.4vw,3rem)] font-light italic leading-[1.12] text-alabaster">
+                  “Clarity scales when dependencies are made visible early.”
+                </blockquote>
+
+                <div class="glass-card mt-7 rounded-sm p-6 text-left md:p-8">
+                  <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-white/[0.07] pb-4">
+                    <div>
+                      <h3 class="text-lg font-medium text-alabaster md:text-xl">Delivery Manager</h3>
+                      <p class="mt-1 text-sm text-bronze">Metric Tree Labs</p>
+                    </div>
+                    <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-pewter">Dec 2023 – May 2024</span>
+                  </div>
+                  <p class="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-pewter">
+                    Kochi, India
+                  </p>
+                  <ul class="mt-5 space-y-3 text-sm font-light leading-relaxed text-alabaster/80">
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Coordinated delivery activities and collaborated with cross-functional teams to progress project requirements and planned deliverables.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Worked with development, design, and business teams to track tasks, dependencies, and delivery progress.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Followed up on project issues and supported client communication, requirement clarification, and project updates.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Maintained project documentation and activity tracking to support delivery coordination.</span></li>
+                  </ul>
+                  <div class="mt-6 flex flex-wrap gap-2">
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Delivery Management</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Dependency Tracking</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Project Documentation</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Stakeholder Updates</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Evolving SVG Motif Column (Right on desktop) -->
+              <div class="flex items-center justify-center md:pl-10">
+                <div class="era-svg glass-card relative flex w-full max-w-md flex-col items-center justify-center overflow-hidden rounded-sm p-8">
+                  <span class="mb-4 self-start font-mono text-[10px] uppercase tracking-[0.2em] text-pewter">Fig. 03 — Dependency Matrix</span>
+                  <svg class="h-52 w-full max-w-[280px] text-alabaster md:h-60" viewBox="0 0 280 200" fill="none" aria-label="Abstract multi-track delivery Gantt and dependency matrix">
+                    <!-- Baseline Grid -->
+                    <line x1="20" y1="45" x2="260" y2="45" stroke="currentColor" stroke-opacity="0.09" />
+                    <line x1="20" y1="85" x2="260" y2="85" stroke="currentColor" stroke-opacity="0.09" />
+                    <line x1="20" y1="125" x2="260" y2="125" stroke="currentColor" stroke-opacity="0.09" />
+                    <line x1="20" y1="165" x2="260" y2="165" stroke="currentColor" stroke-opacity="0.09" />
+                    <!-- Track Bars -->
+                    <rect class="draw-shape" x="28" y="37" width="84" height="16" rx="2" stroke="#F4F4F0" stroke-opacity="0.55" fill="rgba(244,244,240,0.06)" />
+                    <rect class="draw-shape" x="78" y="77" width="102" height="16" rx="2" stroke="#D4AF37" stroke-opacity="0.8" fill="rgba(212,175,55,0.1)" />
+                    <rect class="draw-shape" x="122" y="117" width="94" height="16" rx="2" stroke="#F4F4F0" stroke-opacity="0.55" fill="rgba(244,244,240,0.06)" />
+                    <rect class="draw-shape" x="166" y="157" width="76" height="16" rx="2" stroke="#D4AF37" stroke-opacity="0.9" fill="rgba(212,175,55,0.14)" />
+                    <!-- Dependency Connectors -->
+                    <path d="M112 45 H122 V77" stroke="#D4AF37" stroke-opacity="0.45" stroke-dasharray="3 3" />
+                    <path d="M180 85 H192 V117" stroke="#D4AF37" stroke-opacity="0.45" stroke-dasharray="3 3" />
+                    <path d="M216 125 H226 V157" stroke="#D4AF37" stroke-opacity="0.45" stroke-dasharray="3 3" />
+                    <!-- Milestone Diamonds -->
+                    <polygon points="112,39 118,45 112,51 106,45" fill="#D4AF37" />
+                    <polygon points="180,79 186,85 180,91 174,85" fill="#F4F4F0" />
+                    <polygon points="242,159 248,165 242,171 236,165" fill="#D4AF37" />
+                    <text x="20" y="22" fill="#8E9299" font-family="JetBrains Mono, monospace" font-size="8" letter-spacing="1.2">BUSINESS · DESIGN · DEV · DELIVERY</text>
+                  </svg>
+                  <p class="mt-4 self-end font-mono text-[10px] tracking-[0.14em] text-pewter/80">TRACKING / CRITICAL PATH</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- ==================== ERA IV: OCT 2024 - PRESENT ==================== -->
+            <article class="timeline-era relative grid grid-cols-1 gap-10 pl-12 md:grid-cols-2 md:gap-16 md:pl-0">
+              <span class="era-node absolute left-[10px] top-3 h-3 w-3 rounded-full border border-gold bg-gold shadow-[0_0_16px_rgba(212,175,55,0.65)] transition-all duration-500 md:left-1/2 md:-translate-x-1/2" aria-hidden="true"></span>
+
+              <!-- Evolving SVG Motif Column (Left on desktop) -->
+              <div class="order-2 flex items-center justify-center md:order-1 md:pr-10">
+                <div class="era-svg glass-card relative flex w-full max-w-md flex-col items-center justify-center overflow-hidden rounded-sm border-gold/25 p-8">
+                  <div class="mb-4 flex w-full items-center justify-between font-mono text-[10px] uppercase tracking-[0.2em]">
+                    <span class="text-pewter">Fig. 04 — Agile Astrolabe</span>
+                    <span class="inline-flex items-center gap-1.5 text-gold"><span class="h-1.5 w-1.5 animate-pulse rounded-full bg-gold"></span>Live</span>
+                  </div>
+                  <svg class="h-56 w-56 text-alabaster md:h-64 md:w-64" viewBox="0 0 260 260" fill="none" aria-label="Complex orbital Scrum and cross-functional alignment astrolabe">
+                    <g class="orbit-cw">
+                      <circle cx="130" cy="130" r="108" stroke="currentColor" stroke-opacity="0.14" stroke-dasharray="2 6" />
+                      <circle cx="130" cy="22" r="4" fill="#D4AF37" />
+                      <circle cx="238" cy="130" r="3" fill="#F4F4F0" />
+                      <circle cx="130" cy="238" r="3" fill="#F4F4F0" />
+                      <circle cx="22" cy="130" r="3" fill="#D4AF37" />
+                    </g>
+                    <g class="orbit-ccw">
+                      <circle cx="130" cy="130" r="78" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="14 8" />
+                      <rect x="75" y="75" width="110" height="110" transform="rotate(45 130 130)" stroke="currentColor" stroke-opacity="0.2" stroke-width="0.9" />
+                    </g>
+                    <circle class="draw-shape" cx="130" cy="130" r="46" stroke="#D4AF37" stroke-width="1.25" />
+                    <!-- Inner QA Checkmark / Verification Precision -->
+                    <path d="M114 130 L125 141 L147 118" stroke="#F4F4F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                    <text x="130" y="13" text-anchor="middle" fill="#8E9299" font-family="JetBrains Mono, monospace" font-size="7.5" letter-spacing="1.4">SPRINT</text>
+                  </svg>
+                  <p class="mt-4 self-end font-mono text-[10px] tracking-[0.14em] text-gold/85">PRESENT / DUBAI, UAE</p>
+                </div>
+              </div>
+
+              <!-- Content Column (Right on desktop) -->
+              <div class="order-1 md:order-2 md:pl-10">
+                <div class="flex flex-wrap items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em] text-gold">
+                  <span>Era 04 &nbsp;·&nbsp; Oct 2024 — Present</span>
+                  <span class="rounded-full border border-gold/40 bg-gold/10 px-2.5 py-0.5 text-[9px] text-gold">Current Role</span>
+                </div>
+                <blockquote class="mt-3 font-serif text-[clamp(1.9rem,3.4vw,3rem)] font-light italic leading-[1.12] text-alabaster">
+                  “Orchestrating sprints, teams, and quality as one living cadence.”
+                </blockquote>
+
+                <div class="glass-card mt-7 rounded-sm border-gold/25 p-6 md:p-8">
+                  <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-white/[0.07] pb-4">
+                    <div>
+                      <h3 class="text-lg font-medium text-alabaster md:text-xl">Project Scrum Master</h3>
+                      <p class="mt-1 text-sm text-bronze">Dev Centre House</p>
+                    </div>
+                    <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-gold">Oct 2024 – Present</span>
+                  </div>
+                  <p class="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-pewter">
+                    Dubai, United Arab Emirates
+                  </p>
+                  <ul class="mt-5 space-y-3 text-sm font-light leading-relaxed text-alabaster/85">
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Coordinate project delivery activities across cross-functional teams, aligning business requirements, development work, testing, and project objectives.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Facilitate communication between Business Analysts, UI/UX designers, developers, QA teams, and stakeholders.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Support Agile execution through sprint coordination, backlog tracking, progress monitoring, and issue follow-ups.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Track timelines, deliverables, dependencies, resource availability, and planned leave to support delivery planning and visibility.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Coordinate client discussions, project demonstrations, feedback collection, and follow-up on outstanding issues.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Maintain project trackers and stakeholder updates using Jira, Asana, and Excel; use GitHub to follow project progress.</span></li>
+                    <li class="flex gap-3"><span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold"></span><span>Contribute to quality assurance through functional testing, test case preparation, defect reporting, retesting, and regression testing.</span></li>
+                  </ul>
+                  <div class="mt-6 flex flex-wrap gap-2">
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Agile / Scrum</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Jira</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Asana</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Excel</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">GitHub</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Regression Testing</span>
+                    <span class="pill-tag rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Resource Tracking</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SELECTED PROJECT EXPERIENCE (6 PROJECTS FROM CV)                    -->
+    <!-- =================================================================== -->
+    <section id="projects" class="relative border-t border-white/[0.06] bg-charcoal/55 py-24 md:py-32">
+      <div class="mx-auto max-w-7xl px-6 md:px-10">
+        <div class="reveal-block flex flex-col justify-between gap-8 md:flex-row md:items-end">
+          <div class="max-w-2xl">
+            <div class="mb-4 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em] text-gold">
+              <span class="inline-block h-[1px] w-8 bg-gold"></span>
+              <span>Selected Project Portfolio</span>
+            </div>
+            <h2 class="font-serif text-[clamp(2.2rem,4.6vw,4rem)] font-light leading-[1.04] text-alabaster">
+              Cross-domain <span class="italic text-gold/90">delivery footprint</span>.
+            </h2>
+            <p class="mt-4 text-sm font-light leading-relaxed text-pewter md:text-base">
+              Project exposure spanning banking, logistics, finance, education, and real estate technology—combining coordination, workflow clarity, and hands-on testing rigor.
+            </p>
+          </div>
+
+          <!-- Domain Filter Pills -->
+          <div class="flex flex-wrap gap-2 lg:flex-nowrap lg:shrink-0" role="tablist" aria-label="Filter projects by industry domain">
+            <button type="button" class="filter-btn is-selected interactive-target whitespace-nowrap rounded-full border border-white/10 px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-pewter transition-colors hover:text-alabaster" data-filter="all">All (6)</button>
+            <button type="button" class="filter-btn interactive-target whitespace-nowrap rounded-full border border-white/10 px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-pewter transition-colors hover:text-alabaster" data-filter="banking-finance">Banking &amp; Finance</button>
+            <button type="button" class="filter-btn interactive-target whitespace-nowrap rounded-full border border-white/10 px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-pewter transition-colors hover:text-alabaster" data-filter="logistics">Logistics</button>
+            <button type="button" class="filter-btn interactive-target whitespace-nowrap rounded-full border border-white/10 px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-pewter transition-colors hover:text-alabaster" data-filter="education">Education</button>
+            <button type="button" class="filter-btn interactive-target whitespace-nowrap rounded-full border border-white/10 px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-pewter transition-colors hover:text-alabaster" data-filter="real-estate">Real Estate</button>
+          </div>
+        </div>
+
+        <div class="mt-14 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3" id="projects-grid">
+          <!-- 1. PRIMIS Banking -->
+          <article class="project-card glass-card flex flex-col justify-between rounded-sm p-7" data-domain="banking-finance">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[10px] uppercase tracking-[0.18em] text-gold">Banking · Web &amp; Mobile</span>
+                <svg class="h-5 w-5 text-pewter/80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                  <path d="M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M2 18h20M12 3l10 5H2l10-5z" />
+                </svg>
+              </div>
+              <h3 class="mt-5 font-serif text-2xl font-normal text-alabaster">PRIMIS Banking</h3>
+              <p class="mt-3 text-sm font-light leading-relaxed text-pewter">
+                Mobile and web banking application with an operations management platform. Prepared and executed test scenarios covering account and bank combinations, bank switching, services, terms and conditions, authentication, session expiry, and iOS/Android functionality.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-1.5 border-t border-white/[0.06] pt-4">
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">iOS &amp; Android</span>
+              <span class="text-white/15">·</span>
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">Test Scenarios</span>
+              <span class="text-white/15">·</span>
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">Operations QA</span>
+            </div>
+          </article>
+
+          <!-- 2. LYTX Arc Tool -->
+          <article class="project-card glass-card flex flex-col justify-between rounded-sm p-7" data-domain="logistics">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[10px] uppercase tracking-[0.18em] text-gold">Logistics · Automation</span>
+                <svg class="h-5 w-5 text-pewter/80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                  <rect x="2" y="7" width="13" height="10" rx="1" />
+                  <path d="M15 10h4l3 3v4h-7V10z" />
+                  <circle cx="6.5" cy="17.5" r="1.5" />
+                  <circle cx="18.5" cy="17.5" r="1.5" />
+                </svg>
+              </div>
+              <h3 class="mt-5 font-serif text-2xl font-normal text-alabaster">LYTX Arc Tool</h3>
+              <p class="mt-3 text-sm font-light leading-relaxed text-pewter">
+                E-learning and training automation platform supporting shipping and logistics processes.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-1.5 border-t border-white/[0.06] pt-4">
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">E-Learning</span>
+              <span class="text-white/15">·</span>
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">Shipping &amp; Logistics</span>
+            </div>
+          </article>
+
+          <!-- 3. FedEx Operational Data Entry -->
+          <article class="project-card glass-card flex flex-col justify-between rounded-sm p-7" data-domain="logistics">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[10px] uppercase tracking-[0.18em] text-gold">Logistics · Operations</span>
+                <svg class="h-5 w-5 text-pewter/80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" rx="1.5" />
+                  <path d="M8 9h8M8 13h8M8 17h5" />
+                </svg>
+              </div>
+              <h3 class="mt-5 font-serif text-2xl font-normal text-alabaster">FedEx Operational Data Entry</h3>
+              <p class="mt-3 text-sm font-light leading-relaxed text-pewter">
+                Training and process automation project focused on operational data-entry workflows.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-1.5 border-t border-white/[0.06] pt-4">
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">Process Automation</span>
+              <span class="text-white/15">·</span>
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">Data Workflows</span>
+            </div>
+          </article>
+
+          <!-- 4. APPTIO & Driver Tool -->
+          <article class="project-card glass-card flex flex-col justify-between rounded-sm p-7" data-domain="banking-finance">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[10px] uppercase tracking-[0.18em] text-gold">Finance &amp; Banking</span>
+                <svg class="h-5 w-5 text-pewter/80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                  <path d="M4 19h16M7 16v-5M12 16V7M17 16v-3" />
+                </svg>
+              </div>
+              <h3 class="mt-5 font-serif text-2xl font-normal text-alabaster">APPTIO &amp; Driver Tool</h3>
+              <p class="mt-3 text-sm font-light leading-relaxed text-pewter">
+                Training and process automation projects supporting finance and banking-related workflows.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-1.5 border-t border-white/[0.06] pt-4">
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">Training Automation</span>
+              <span class="text-white/15">·</span>
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">Financial Ops</span>
+            </div>
+          </article>
+
+          <!-- 5. Flaviant -->
+          <article class="project-card glass-card flex flex-col justify-between rounded-sm p-7" data-domain="education">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[10px] uppercase tracking-[0.18em] text-gold">Education · Platform</span>
+                <svg class="h-5 w-5 text-pewter/80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                  <path d="M12 4L2 9l10 5 10-5-10-5zM6 11.5v4.5c0 1.6 2.7 3 6 3s6-1.4 6-3v-4.5" />
+                </svg>
+              </div>
+              <h3 class="mt-5 font-serif text-2xl font-normal text-alabaster">Flaviant</h3>
+              <p class="mt-3 text-sm font-light leading-relaxed text-pewter">
+                Social media platform for an educational academy focused on students.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-1.5 border-t border-white/[0.06] pt-4">
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">EdTech</span>
+              <span class="text-white/15">·</span>
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">Student Community</span>
+            </div>
+          </article>
+
+          <!-- 6. FindQo & Tenantin -->
+          <article class="project-card glass-card flex flex-col justify-between rounded-sm p-7" data-domain="real-estate">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[10px] uppercase tracking-[0.18em] text-gold">Real Estate Tech · Ireland</span>
+                <svg class="h-5 w-5 text-pewter/80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                  <path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1v-9z" />
+                </svg>
+              </div>
+              <h3 class="mt-5 font-serif text-2xl font-normal text-alabaster">FindQo &amp; Tenantin</h3>
+              <p class="mt-3 text-sm font-light leading-relaxed text-pewter">
+                Ireland-based real estate platform and tenant profiling solution.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-1.5 border-t border-white/[0.06] pt-4">
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">PropTech</span>
+              <span class="text-white/15">·</span>
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-pewter/85">Tenant Profiling</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PHASE 3: THE SYNTHESIS (EXECUTIVE OVERVIEW & BENTO CAPABILITIES)    -->
+    <!-- =================================================================== -->
+    <section id="synthesis" class="relative overflow-hidden border-t border-white/[0.06] py-24 md:py-36">
+      <div class="ambient-glow -right-32 top-1/3 h-[480px] w-[480px] bg-gold/[0.045]"></div>
+
+      <div class="relative z-10 mx-auto max-w-7xl px-6 md:px-10">
+        <!-- Executive Overview Header -->
+        <div class="reveal-block grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
+          <div class="lg:col-span-7">
+            <div class="mb-4 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em] text-gold">
+              <span class="inline-block h-[1px] w-8 bg-gold"></span>
+              <span>Phase III · Who I Am Today</span>
+            </div>
+            <h2 class="font-serif text-[clamp(2.4rem,5.2vw,4.6rem)] font-light leading-[1.02] text-alabaster">
+              The <span class="italic text-gold/90">synthesis</span> of delivery, empathy &amp; precision.
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="text-sm font-light leading-[1.8] text-alabaster/85 md:text-base">
+              Project delivery and coordination professional with 5+ years of experience supporting software development, cross-functional team coordination, stakeholder communication, and quality assurance. Experienced in requirements gathering, delivery tracking, client demonstrations, and hands-on manual testing across web and mobile applications—combining practical coordination with a grounded understanding of the SDLC and Agile delivery.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bento Grid of Technical Skills, Tools, Competencies & Education -->
+        <div class="mt-16 grid grid-cols-1 gap-5 md:grid-cols-6 lg:grid-cols-12">
+          <!-- Bento 1: Project & Work Management -->
+          <div class="reveal-card glass-card rounded-sm p-7 md:col-span-3 lg:col-span-4">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold">01 / Management</span>
+              <svg class="h-4 w-4 text-pewter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                <rect x="3" y="4" width="7" height="16" rx="1" />
+                <rect x="14" y="4" width="7" height="10" rx="1" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-lg font-medium text-alabaster">Project &amp; Work Management</h3>
+            <p class="mt-2 text-xs font-light leading-relaxed text-pewter">Structured boards, sprint visibility, and executive-ready trackers.</p>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Jira</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Asana</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Trello</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Excel</span>
+            </div>
+          </div>
+
+          <!-- Bento 2: Quality Assurance (Wide Card) -->
+          <div class="reveal-card glass-card rounded-sm p-7 md:col-span-3 lg:col-span-8">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold">02 / Verification</span>
+              <svg class="h-4 w-4 text-pewter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                <path d="M12 3l8 4v5c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V7l8-4z" />
+                <path d="M8.5 12l2.5 2.5 4.5-5" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-lg font-medium text-alabaster">Quality Assurance &amp; Testing</h3>
+            <p class="mt-2 max-w-xl text-xs font-light leading-relaxed text-pewter">Hands-on validation protecting release confidence across web, iOS, and Android platforms.</p>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Manual Testing</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Functional Testing</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Test Case Design</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Defect Reporting</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Retesting</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Regression Testing</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Smoke &amp; Sanity Testing</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">UAT Support</span>
+            </div>
+          </div>
+
+          <!-- Bento 3: Delivery & Reporting -->
+          <div class="reveal-card glass-card rounded-sm p-7 md:col-span-3 lg:col-span-5">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold">03 / Visibility</span>
+              <svg class="h-4 w-4 text-pewter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-lg font-medium text-alabaster">Delivery &amp; Reporting</h3>
+            <ul class="mt-5 space-y-2.5 text-sm font-light text-pewter">
+              <li class="flex items-center gap-2.5"><span class="h-1 w-1 rounded-full bg-gold"></span>Project Trackers</li>
+              <li class="flex items-center gap-2.5"><span class="h-1 w-1 rounded-full bg-gold"></span>Timeline Monitoring</li>
+              <li class="flex items-center gap-2.5"><span class="h-1 w-1 rounded-full bg-gold"></span>Resource Availability Tracking</li>
+              <li class="flex items-center gap-2.5"><span class="h-1 w-1 rounded-full bg-gold"></span>Stakeholder Progress Updates</li>
+            </ul>
+          </div>
+
+          <!-- Bento 4: Methodologies -->
+          <div class="reveal-card glass-card rounded-sm p-7 md:col-span-3 lg:col-span-4">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold">04 / Frameworks</span>
+              <svg class="h-4 w-4 text-pewter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                <path d="M4 12a8 8 0 0114-5.3L20 9M20 4v5h-5M20 12a8 8 0 01-14 5.3L4 15M4 20v-5h5" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-lg font-medium text-alabaster">Methodologies</h3>
+            <div class="mt-6 space-y-3">
+              <div class="flex items-center justify-between gap-3 border-b border-white/[0.06] pb-2.5">
+                <span class="text-sm font-light text-alabaster/90">Agile Delivery</span>
+                <span class="shrink-0 whitespace-nowrap font-mono text-[10px] uppercase tracking-[0.14em] text-gold">Core</span>
+              </div>
+              <div class="flex items-center justify-between gap-3 border-b border-white/[0.06] pb-2.5">
+                <span class="text-sm font-light text-alabaster/90">Scrum</span>
+                <span class="shrink-0 whitespace-nowrap font-mono text-[10px] uppercase tracking-[0.14em] text-gold">Core</span>
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="text-sm font-light text-alabaster/90">Software Development Life Cycle (SDLC)</span>
+                <span class="shrink-0 whitespace-nowrap font-mono text-[10px] uppercase tracking-[0.14em] text-pewter">End-to-End</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bento 5: Collaboration & Mobile -->
+          <div class="reveal-card glass-card flex flex-col justify-between rounded-sm p-7 md:col-span-6 lg:col-span-3">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold">05 / Platforms</span>
+                <svg class="h-4 w-4 text-pewter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                  <rect x="7" y="2" width="10" height="20" rx="2" />
+                  <circle cx="12" cy="18" r="0.8" fill="currentColor" />
+                </svg>
+              </div>
+              <h3 class="mt-4 text-lg font-medium text-alabaster">Tracking &amp; Mobile</h3>
+              <p class="mt-2 text-xs font-light leading-relaxed text-pewter">Development tracking paired with cross-OS mobile verification.</p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">GitHub</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">iOS</span>
+              <span class="pill-tag rounded-full px-3.5 py-1.5 font-mono text-[11px] text-alabaster/90">Android</span>
+            </div>
+          </div>
+
+          <!-- Bento 6: All 13 Core Competencies -->
+          <div class="reveal-card glass-card rounded-sm p-7 md:col-span-6 lg:col-span-8">
+            <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold">06 / Core Competencies</span>
+            <h3 class="mt-3 text-lg font-medium text-alabaster">Integrated Delivery Discipline</h3>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Project Coordination &amp; Delivery</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Agile / Scrum</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Requirements Gathering</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Cross-functional Coordination</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Stakeholder Communication</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Project Tracking &amp; Reporting</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Sprint &amp; Backlog Coordination</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Resource Availability Tracking</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Manual Functional Testing</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Test Case Design</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Defect Reporting &amp; Retesting</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">Regression, Smoke &amp; Sanity Testing</span>
+              <span class="pill-tag rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-pewter">UAT Support</span>
+            </div>
+          </div>
+
+          <!-- Bento 7: Academic Credential -->
+          <div class="reveal-card glass-card flex flex-col justify-between rounded-sm border-gold/20 p-7 md:col-span-6 lg:col-span-4">
+            <div>
+              <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold">07 / Education</span>
+              <h3 class="mt-4 font-serif text-2xl font-light text-alabaster">B.Tech, Computer Science &amp; Engineering</h3>
+              <p class="mt-2 text-sm text-bronze">Kerala Technical University (KTU)</p>
+            </div>
+            <div class="mt-6 flex items-center justify-between border-t border-white/[0.07] pt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-pewter">
+              <span>2017 — 2021</span>
+              <span>Kerala, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PHASE 4: THE EPILOGUE & CONNECTION HUB                              -->
+    <!-- =================================================================== -->
+    <section id="connect" class="relative overflow-hidden border-t border-white/[0.06] bg-charcoal/70 py-28 md:py-40">
+      <div class="ambient-glow left-1/2 bottom-0 h-[420px] w-[760px] -translate-x-1/2 bg-gold/[0.06]"></div>
+
+      <div class="relative z-10 mx-auto max-w-5xl px-6 text-center md:px-10">
+        <div class="reveal-block">
+          <p class="mb-5 font-mono text-[11px] uppercase tracking-[0.24em] text-gold">Phase IV · The Epilogue</p>
+          <h2 class="font-serif text-[clamp(2.6rem,6.4vw,5.6rem)] font-light leading-[1] tracking-[-0.02em] text-alabaster">
+            Let’s bring <span class="italic text-gold/95">clarity</span> to your next delivery.
+          </h2>
+          <p class="mx-auto mt-7 max-w-2xl text-sm font-light leading-[1.8] text-pewter md:text-base">
+            Open to conversations around Project Delivery, Scrum Master leadership, Business Analysis, and Quality Assurance collaborations—based in Dubai, UAE and connected globally.
+          </p>
+
+          <!-- Primary Direct Connect Buttons -->
+          <div class="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <button type="button" data-open-modal class="magnetic-btn interactive-target inline-flex w-full items-center justify-center gap-3 rounded-full border border-gold bg-gold px-8 py-4 font-mono text-xs font-medium uppercase tracking-[0.18em] text-obsidian transition-colors hover:bg-alabaster hover:border-alabaster sm:w-auto">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" />
+              </svg>
+              Connect via Email
+            </button>
+
+            <a href="https://www.linkedin.com/in/mariamanujoseph/" target="_blank" rel="noopener noreferrer" class="magnetic-btn interactive-target inline-flex w-full items-center justify-center gap-3 rounded-full border border-white/20 bg-white/[0.03] px-8 py-4 font-mono text-xs uppercase tracking-[0.18em] text-alabaster transition-colors hover:border-gold hover:bg-gold/[0.1] sm:w-auto">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              Connect on LinkedIn
+            </a>
+
+            <a href="CV/Maria-Manu-Joseph-CV.pdf" download="Maria-Manu-Joseph-CV.pdf" class="magnetic-btn interactive-target inline-flex w-full items-center justify-center gap-3 rounded-full border border-white/20 bg-white/[0.03] px-7 py-4 font-mono text-xs uppercase tracking-[0.18em] text-alabaster transition-colors hover:border-gold hover:bg-gold/[0.1] sm:w-auto">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" />
+              </svg>
+              Download CV
+            </a>
+          </div>
+
+          <!-- Secondary Direct Contact Line -->
+          <div class="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono text-[11px] tracking-[0.12em] text-pewter">
+            <span>Dubai, UAE</span>
+            <span class="hidden text-white/15 sm:inline">·</span>
+            <a href="mailto:mariamanujoseph1999@gmail.com" class="transition-colors hover:text-gold interactive-target">mariamanujoseph1999@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/[0.06] bg-obsidian py-8">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 font-mono text-[10px] uppercase tracking-[0.18em] text-pewter/80 sm:flex-row md:px-10">
+      <p>© <span id="year">2026</span> Maria Manu Joseph</p>
+      <p>Crafted with precision &amp; zero heavy assets</p>
+    </div>
+  </footer>
+
+  <!-- =================================================================== -->
+  <!-- EMAIL CONNECT MODAL                                                 -->
+  <!-- =================================================================== -->
+  <div id="connect-modal" class="invisible fixed inset-0 z-[90] flex items-center justify-center bg-black/75 p-4 opacity-0 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel relative w-full max-w-md rounded-sm border border-gold/30 bg-[#13161A] p-8 shadow-2xl">
+      <button type="button" id="close-modal" class="interactive-target absolute right-5 top-5 flex h-8 w-8 items-center justify-center rounded-full border border-white/10 text-pewter transition-colors hover:border-gold hover:text-alabaster" aria-label="Close contact dialog">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-gold">Direct Contact</p>
+      <h3 id="modal-title" class="mt-2 font-serif text-3xl font-light text-alabaster">Start a conversation</h3>
+      <p class="mt-2 text-sm font-light text-pewter">
+        Reach Maria directly via email or copy her address for your preferred client.
+      </p>
+
+      <!-- Email Box -->
+      <div class="mt-6 flex items-center justify-between gap-3 rounded-sm border border-white/10 bg-white/[0.03] px-4 py-3">
+        <span class="truncate font-mono text-xs text-alabaster" id="email-text">mariamanujoseph1999@gmail.com</span>
+        <button type="button" id="copy-email-btn" class="interactive-target shrink-0 rounded-full border border-gold/40 bg-gold/10 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.14em] text-gold transition-colors hover:bg-gold hover:text-obsidian">
+          Copy
+        </button>
+      </div>
+
+      <!-- Actions -->
+      <div class="mt-7 flex flex-col gap-3">
+        <a href="mailto:mariamanujoseph1999@gmail.com?subject=Project%20Delivery%20%2F%20Collaboration%20Inquiry" class="interactive-target inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold px-6 py-3 font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-obsidian transition-colors hover:bg-alabaster">
+          Open Mail App
+        </a>
+        <a href="CV/Maria-Manu-Joseph-CV.pdf" download="Maria-Manu-Joseph-CV.pdf" class="interactive-target inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-6 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-pewter transition-colors hover:border-gold hover:text-alabaster">
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" />
+          </svg>
+          Download CV (PDF)
+        </a>
+        <p id="copy-feedback" class="h-4 text-center font-mono text-[10px] uppercase tracking-[0.16em] text-gold opacity-0 transition-opacity" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================== -->
+  <!-- SCRIPTS: GSAP SCROLL CHOREOGRAPHY & MICRO-INTERACTIONS              -->
+  <!-- =================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+      // ---------------- Palette Switcher ----------------
+      const paletteToggle = document.getElementById('palette-toggle');
+      const palettePopover = document.getElementById('palette-popover');
+      const swatchBtns = document.querySelectorAll('.swatch-btn');
+
+      const syncSwatches = () => {
+        const active = document.documentElement.getAttribute('data-palette') || 'gold';
+        swatchBtns.forEach((btn) => {
+          btn.classList.toggle('is-active', btn.dataset.palette === active);
+        });
+      };
+
+      if (paletteToggle && palettePopover) {
+        syncSwatches();
+        paletteToggle.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const open = palettePopover.classList.toggle('is-open');
+          paletteToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('click', (e) => {
+          if (!palettePopover.contains(e.target) && e.target !== paletteToggle) {
+            palettePopover.classList.remove('is-open');
+            paletteToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+        swatchBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const p = btn.dataset.palette;
+            document.documentElement.setAttribute('data-palette', p);
+            try { localStorage.setItem('mmj-palette', p); } catch (e) {}
+            syncSwatches();
+            palettePopover.classList.remove('is-open');
+            paletteToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // ---------------- Interactive Geometric Background Canvas ----------------
+      const geoCanvas = document.getElementById('geo-canvas');
+      if (geoCanvas && !prefersReducedMotion) {
+        const ctx = geoCanvas.getContext('2d');
+        let w = (geoCanvas.width = window.innerWidth);
+        let h = (geoCanvas.height = window.innerHeight);
+        const pointer = { x: -9999, y: -9999, active: false };
+        const nodeCount = Math.min(46, Math.max(22, Math.floor((w * h) / 36000)));
+        const nodes = Array.from({ length: nodeCount }, (_, idx) => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - 0.5) * 0.28,
+          vy: (Math.random() - 0.5) * 0.28,
+          r: idx % 5 === 0 ? 2.4 : 1.5,
+          diamond: idx % 6 === 0,
+        }));
+
+        const resizeCanvas = () => {
+          w = geoCanvas.width = window.innerWidth;
+          h = geoCanvas.height = window.innerHeight;
+        };
+        window.addEventListener('resize', resizeCanvas, { passive: true });
+        window.addEventListener('mousemove', (e) => {
+          pointer.x = e.clientX;
+          pointer.y = e.clientY;
+          pointer.active = true;
+        }, { passive: true });
+        document.addEventListener('mouseleave', () => { pointer.active = false; });
+
+        const getAccentRgb = () => {
+          const v = getComputedStyle(document.documentElement).getPropertyValue('--accent-rgb').trim();
+          return v || '212, 175, 55';
+        };
+
+        const renderGeo = () => {
+          ctx.clearRect(0, 0, w, h);
+          const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+          const rgb = getAccentRgb();
+          const baseRgb = isLight ? '20, 21, 24' : '244, 244, 240';
+
+          // Update nodes
+          for (let i = 0; i < nodes.length; i++) {
+            const n = nodes[i];
+            n.x += n.vx;
+            n.y += n.vy;
+            if (n.x < -20) n.x = w + 20;
+            if (n.x > w + 20) n.x = -20;
+            if (n.y < -20) n.y = h + 20;
+            if (n.y > h + 20) n.y = -20;
+
+            // Subtle pointer repulsion/attraction halo
+            if (pointer.active) {
+              const dx = pointer.x - n.x;
+              const dy = pointer.y - n.y;
+              const dist = Math.hypot(dx, dy);
+              if (dist < 170 && dist > 1) {
+                const alpha = (1 - dist / 170) * (isLight ? 0.34 : 0.28);
+                ctx.beginPath();
+                ctx.moveTo(n.x, n.y);
+                ctx.lineTo(pointer.x, pointer.y);
+                ctx.strokeStyle = `rgba(${rgb}, ${alpha.toFixed(3)})`;
+                ctx.lineWidth = 0.85;
+                ctx.stroke();
+              }
+            }
+          }
+
+          // Connecting mesh lines
+          for (let i = 0; i < nodes.length; i++) {
+            for (let j = i + 1; j < nodes.length; j++) {
+              const a = nodes[i], b = nodes[j];
+              const d = Math.hypot(a.x - b.x, a.y - b.y);
+              if (d < 165) {
+                const alpha = (1 - d / 165) * (isLight ? 0.14 : 0.11);
+                ctx.beginPath();
+                ctx.moveTo(a.x, a.y);
+                ctx.lineTo(b.x, b.y);
+                ctx.strokeStyle = `rgba(${baseRgb}, ${alpha.toFixed(3)})`;
+                ctx.lineWidth = 0.6;
+                ctx.stroke();
+              }
+            }
+          }
+
+          // Draw nodes (circles & architectural diamonds)
+          for (let i = 0; i < nodes.length; i++) {
+            const n = nodes[i];
+            if (n.diamond) {
+              ctx.save();
+              ctx.translate(n.x, n.y);
+              ctx.rotate(Math.PI / 4);
+              ctx.strokeStyle = `rgba(${rgb}, ${isLight ? 0.55 : 0.45})`;
+              ctx.lineWidth = 0.9;
+              ctx.strokeRect(-n.r, -n.r, n.r * 2, n.r * 2);
+              ctx.restore();
+            } else {
+              ctx.beginPath();
+              ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+              ctx.fillStyle = i % 3 === 0
+                ? `rgba(${rgb}, ${isLight ? 0.5 : 0.42})`
+                : `rgba(${baseRgb}, ${isLight ? 0.25 : 0.22})`;
+              ctx.fill();
+            }
+          }
+
+          requestAnimationFrame(renderGeo);
+        };
+        requestAnimationFrame(renderGeo);
+      }
+
+      // ---------------- Theme Toggle (Dark / Light) ----------------
+      const themeToggle = document.getElementById('theme-toggle');
+      const syncThemeAria = () => {
+        const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        themeToggle.setAttribute('aria-label', isLight ? 'Switch to dark theme' : 'Switch to light theme');
+        themeToggle.setAttribute('title', isLight ? 'Switch to dark mode' : 'Switch to light mode');
+      };
+      if (themeToggle) {
+        syncThemeAria();
+        themeToggle.addEventListener('click', () => {
+          const current = document.documentElement.getAttribute('data-theme') || 'dark';
+          const next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try {
+            localStorage.setItem('mmj-theme', next);
+          } catch (e) {}
+          syncThemeAria();
+        });
+      }
+
+      // ---------------- Modal Logic ----------------
+      const modal = document.getElementById('connect-modal');
+      const openBtns = document.querySelectorAll('[data-open-modal]');
+      const closeBtn = document.getElementById('close-modal');
+      const copyEmailBtn = document.getElementById('copy-email-btn');
+      const copyFeedback = document.getElementById('copy-feedback');
+
+      const openModal = () => {
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+        setTimeout(() => closeBtn.focus(), 100);
+      };
+
+      const closeModal = () => {
+        modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+      };
+
+      openBtns.forEach((btn) => btn.addEventListener('click', openModal));
+      closeBtn.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+      });
+
+      const showFeedback = (msg) => {
+        copyFeedback.textContent = msg;
+        copyFeedback.classList.remove('opacity-0');
+        clearTimeout(showFeedback._t);
+        showFeedback._t = setTimeout(() => {
+          copyFeedback.classList.add('opacity-0');
+        }, 2200);
+      };
+
+      const copyText = async (value, btn, label) => {
+        try {
+          await navigator.clipboard.writeText(value);
+        } catch {
+          const temp = document.createElement('textarea');
+          temp.value = value;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          temp.remove();
+        }
+        const original = btn.textContent;
+        btn.textContent = 'Copied ✓';
+        showFeedback(`${label} copied to clipboard`);
+        setTimeout(() => {
+          btn.textContent = original;
+        }, 1800);
+      };
+
+      copyEmailBtn.addEventListener('click', () => copyText('mariamanujoseph1999@gmail.com', copyEmailBtn, 'Email address'));
+
+      // ---------------- Project Domain Filters ----------------
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach((b) => b.classList.remove('is-selected'));
+          btn.classList.add('is-selected');
+          const domain = btn.dataset.filter;
+
+          projectCards.forEach((card) => {
+            const match = domain === 'all' || card.dataset.domain === domain;
+            if (match) {
+              card.style.display = 'flex';
+              card.style.opacity = '1';
+              card.style.transform = 'translateY(0)';
+              if (!prefersReducedMotion && window.gsap) {
+                gsap.killTweensOf(card);
+                gsap.fromTo(card, { opacity: 0.4, y: 8 }, { opacity: 1, y: 0, duration: 0.24, ease: 'power2.out', clearProps: 'transform' });
+              }
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // ---------------- Desktop Custom Cursor ----------------
+      if (isFinePointer && !prefersReducedMotion) {
+        const ring = document.getElementById('cursor-ring');
+        const dot = document.getElementById('cursor-dot');
+        let mouseX = -100, mouseY = -100;
+        let ringX = -100, ringY = -100;
+
+        window.addEventListener('mousemove', (e) => {
+          mouseX = e.clientX;
+          mouseY = e.clientY;
+          dot.style.left = `${mouseX}px`;
+          dot.style.top = `${mouseY}px`;
+          ring.classList.add('is-active');
+          dot.classList.add('is-active');
+        }, { passive: true });
+
+        document.addEventListener('mouseleave', () => {
+          ring.classList.remove('is-active');
+          dot.classList.remove('is-active');
+        });
+
+        const animateRing = () => {
+          ringX += (mouseX - ringX) * 0.16;
+          ringY += (mouseY - ringY) * 0.16;
+          ring.style.left = `${ringX}px`;
+          ring.style.top = `${ringY}px`;
+          requestAnimationFrame(animateRing);
+        };
+        requestAnimationFrame(animateRing);
+
+        document.querySelectorAll('.interactive-target, a, button').forEach((el) => {
+          el.addEventListener('mouseenter', () => ring.classList.add('is-hover'));
+          el.addEventListener('mouseleave', () => ring.classList.remove('is-hover'));
+        });
+
+        // Magnetic hover on primary buttons
+        document.querySelectorAll('.magnetic-btn').forEach((btn) => {
+          btn.addEventListener('mousemove', (e) => {
+            const rect = btn.getBoundingClientRect();
+            const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.18;
+            const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.18;
+            btn.style.transform = `translate(${dx}px, ${dy}px)`;
+          });
+          btn.addEventListener('mouseleave', () => {
+            btn.style.transform = 'translate(0, 0)';
+          });
+        });
+      }
+
+      // ---------------- Scroll Progress Hairline (Vanilla fallback + smooth) ----------------
+      const navProgress = document.getElementById('nav-progress');
+      const updateNavProgress = () => {
+        const scrollTop = window.scrollY;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = maxScroll > 0 ? Math.min(scrollTop / maxScroll, 1) : 0;
+        navProgress.style.transform = `scaleX(${progress})`;
+      };
+      window.addEventListener('scroll', updateNavProgress, { passive: true });
+      updateNavProgress();
+
+      // ---------------- GSAP Scroll Choreography ----------------
+      if (prefersReducedMotion || typeof window.gsap === 'undefined') {
+        return;
+      }
+
+      gsap.registerPlugin(ScrollTrigger);
+
+      // Hero Entrance
+      gsap.from('.hero-stagger', {
+        y: 28,
+        opacity: 0,
+        duration: 0.9,
+        stagger: 0.11,
+        ease: 'power3.out',
+        clearProps: 'transform,opacity',
+      });
+
+      // Parallax depth on background SVG astrolabe
+      gsap.utils.toArray('.parallax-slow').forEach((el) => {
+        const speed = parseFloat(el.dataset.speed || '0.2');
+        gsap.to(el, {
+          yPercent: -speed * 80,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '#prologue',
+            start: 'top top',
+            end: 'bottom top',
+            scrub: true,
+          },
+        });
+      });
+
+      // Continuous Timeline Progress Spine (GPU-accelerated scaleY)
+      const timelineBar = document.getElementById('timeline-progress-bar');
+      if (timelineBar) {
+        gsap.to(timelineBar, {
+          scaleY: 1,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '#timeline-wrapper',
+            start: 'top 68%',
+            end: 'bottom 68%',
+            scrub: 0.25,
+          },
+        });
+      }
+
+      // Section headers reveal
+      gsap.utils.toArray('.reveal-block').forEach((block) => {
+        gsap.from(block, {
+          y: 20,
+          opacity: 0.2,
+          duration: 0.55,
+          ease: 'power2.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: {
+            trigger: block,
+            start: 'top 92%',
+            once: true,
+          },
+        });
+      });
+
+      // Timeline Eras staggered choreography + SVG node glow
+      gsap.utils.toArray('.timeline-era').forEach((era) => {
+        const node = era.querySelector('.era-node');
+        const svgCard = era.querySelector('.era-svg');
+        const shapes = era.querySelectorAll('.draw-shape');
+
+        gsap.from(era, {
+          y: 26,
+          opacity: 0.2,
+          duration: 0.6,
+          ease: 'power2.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: {
+            trigger: era,
+            start: 'top 90%',
+            once: true,
+          },
+        });
+
+        if (svgCard) {
+          gsap.from(svgCard, {
+            scale: 0.96,
+            duration: 0.6,
+            ease: 'power2.out',
+            clearProps: 'transform',
+            scrollTrigger: {
+              trigger: era,
+              start: 'top 88%',
+              once: true,
+            },
+          });
+        }
+
+        if (shapes.length) {
+          shapes.forEach((shape) => {
+            if (typeof shape.getTotalLength === 'function') {
+              const l = shape.getTotalLength();
+              gsap.fromTo(
+                shape,
+                { strokeDasharray: l, strokeDashoffset: l },
+                {
+                  strokeDashoffset: 0,
+                  duration: 1.0,
+                  ease: 'power2.out',
+                  scrollTrigger: {
+                    trigger: era,
+                    start: 'top 84%',
+                    once: true,
+                  },
+                }
+              );
+            }
+          });
+        }
+
+        if (node) {
+          ScrollTrigger.create({
+            trigger: era,
+            start: 'top 62%',
+            onEnter: () => node.classList.add('bg-gold', 'shadow-[0_0_16px_rgba(212,175,55,0.65)]'),
+          });
+        }
+      });
+
+      // Project & Bento cards subtle, snappy individual reveals
+      gsap.utils.toArray('.project-card').forEach((card, i) => {
+        gsap.from(card, {
+          y: 18,
+          opacity: 0.25,
+          duration: 0.45,
+          delay: (i % 3) * 0.05,
+          ease: 'power2.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: {
+            trigger: card,
+            start: 'top 94%',
+            once: true,
+          },
+        });
+      });
+
+      gsap.utils.toArray('.reveal-card').forEach((card, i) => {
+        gsap.from(card, {
+          y: 18,
+          opacity: 0.25,
+          duration: 0.45,
+          delay: (i % 3) * 0.04,
+          ease: 'power2.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: {
+            trigger: card,
+            start: 'top 94%',
+            once: true,
+          },
+        });
+      });
+    });
+  </script>
+</body>
+</html>
